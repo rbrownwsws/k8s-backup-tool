@@ -367,22 +367,22 @@
       },
       {
         "name": "openssl-4.0-libcrypto",
-        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libcrypto-4.0.5_git20261222-r0.apk",
-        "version": "4.0.5_git20261222-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libcrypto-4.0.5_git20261229-r0.apk",
+        "version": "4.0.5_git20261229-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-46587",
-          "checksum": "sha1-KoEFJwUisfldNEb4EKyXxbn+Eb4="
+          "range": "bytes=0-47853",
+          "checksum": "sha1-RaF0H0NnNSyr6tgHnaYeQ3rf9BY="
         },
         "data": {
-          "range": "bytes=46588-2438643",
-          "checksum": "sha256-0k4zIf2ih/HTL+Cmeg8MNz/zVfd/zDqHIdAcjd0HsJ8="
+          "range": "bytes=47854-2440081",
+          "checksum": "sha256-f85cnenrPGnBinNpcs0h2MUg0r1y9oBK382VuhZziNY="
         },
-        "checksum": "Q1KoEFJwUisfldNEb4EKyXxbn+Eb4="
+        "checksum": "Q1RaF0H0NnNSyr6tgHnaYeQ3rf9BY="
       },
       {
         "name": "PQC-RFC-10024",
@@ -405,22 +405,22 @@
       },
       {
         "name": "openssl-4.0-libssl",
-        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libssl-4.0.5_git20261222-r0.apk",
-        "version": "4.0.5_git20261222-r0",
+        "url": "https://packages.wolfi.dev/os/x86_64/openssl-4.0-libssl-4.0.5_git20261229-r0.apk",
+        "version": "4.0.5_git20261229-r0",
         "architecture": "x86_64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-46538",
-          "checksum": "sha1-8jZNG7C5FwYht0nTZILYZYOEH/M="
+          "range": "bytes=0-47803",
+          "checksum": "sha1-Q+JAxOEXE+2Wl/rd0ZcH47dPvKc="
         },
         "data": {
-          "range": "bytes=46539-608173",
-          "checksum": "sha256-dkp17dnzIkABxhB0LnuUcOAbZ0gjhMQRUqKh/S3FPfM="
+          "range": "bytes=47804-609337",
+          "checksum": "sha256-Vu5xEVcZaLNu/6ro8xZ3VDAL/k93NkmzOexIkg7Xpt4="
         },
-        "checksum": "Q18jZNG7C5FwYht0nTZILYZYOEH/M="
+        "checksum": "Q1Q+JAxOEXE+2Wl/rd0ZcH47dPvKc="
       },
       {
         "name": "zlib",
@@ -861,22 +861,22 @@
       },
       {
         "name": "openssl-4.0-libcrypto",
-        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libcrypto-4.0.5_git20261222-r0.apk",
-        "version": "4.0.5_git20261222-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libcrypto-4.0.5_git20261229-r0.apk",
+        "version": "4.0.5_git20261229-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-46622",
-          "checksum": "sha1-+xS1Yu/cI8jHHfX2nwSrJP8HC+M="
+          "range": "bytes=0-47889",
+          "checksum": "sha1-w1sgRMhYHZ/J6fDcYG58S0Y68QY="
         },
         "data": {
-          "range": "bytes=46623-2187654",
-          "checksum": "sha256-NZeI1q6dZyupXHebOcVC7I0EyyIgw1ghIaQS9CIxHrs="
+          "range": "bytes=47890-2189411",
+          "checksum": "sha256-mgFmiizeoYQP345Tn2kkws1vu5CFRKOcJfgQZmrSxM8="
         },
-        "checksum": "Q1+xS1Yu/cI8jHHfX2nwSrJP8HC+M="
+        "checksum": "Q1w1sgRMhYHZ/J6fDcYG58S0Y68QY="
       },
       {
         "name": "PQC-RFC-10024",
@@ -899,22 +899,22 @@
       },
       {
         "name": "openssl-4.0-libssl",
-        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libssl-4.0.5_git20261222-r0.apk",
-        "version": "4.0.5_git20261222-r0",
+        "url": "https://packages.wolfi.dev/os/aarch64/openssl-4.0-libssl-4.0.5_git20261229-r0.apk",
+        "version": "4.0.5_git20261229-r0",
         "architecture": "aarch64",
         "signature": {
           "range": "",
           "checksum": ""
         },
         "control": {
-          "range": "bytes=0-46601",
-          "checksum": "sha1-rEFV+wEGxYVdjRCgV1bbtC9X03I="
+          "range": "bytes=0-47868",
+          "checksum": "sha1-an+hfGVritrlh/P45BBHxEosRbE="
         },
         "data": {
-          "range": "bytes=46602-568305",
-          "checksum": "sha256-YqjWFve+9P0iixGS7i92UTXsPvGF6UdN5/xihdA/VbY="
+          "range": "bytes=47869-568279",
+          "checksum": "sha256-B9sdmWSet7e2nQlE4NsHmvNHe2fmyA9chJmBRWONDGg="
         },
-        "checksum": "Q1rEFV+wEGxYVdjRCgV1bbtC9X03I="
+        "checksum": "Q1an+hfGVritrlh/P45BBHxEosRbE="
       },
       {
         "name": "zlib",
