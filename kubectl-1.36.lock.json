@@ -177,22 +177,22 @@
       },
       {
         "name": "rclone",
-        "url": "https://rbrownwsws.github.io/wolfi-rclone/x86_64/rclone-1.75.0-r23.apk",
-        "version": "1.75.0-r23",
+        "url": "https://rbrownwsws.github.io/wolfi-rclone/x86_64/rclone-1.75.0-r24.apk",
+        "version": "1.75.0-r24",
         "architecture": "x86_64",
         "signature": {
-          "range": "bytes=0-711",
-          "checksum": "sha1-SLEY3xc28Jye5nMO62siKYrr9eU="
+          "range": "bytes=0-714",
+          "checksum": "sha1-GSIgMGv28xN4XzOgVCVyweNGmfY="
         },
         "control": {
-          "range": "bytes=712-5882",
-          "checksum": "sha1-5HAo0xNcExU/SlWgQs3go/wl3G0="
+          "range": "bytes=715-5921",
+          "checksum": "sha1-jTHKpuVTDXHb/9WDlufi7S3GMiQ="
         },
         "data": {
-          "range": "bytes=5883-44878291",
-          "checksum": "sha256-ZZaALReKlLlejHLK3GwvATKPjO9zRYv9NikHVLLveJo="
+          "range": "bytes=5922-44878293",
+          "checksum": "sha256-y1SIDFuqo5ZqGnC9Rid6WAqs9roUOZ4s4akn9QGkhdY="
         },
-        "checksum": "Q15HAo0xNcExU/SlWgQs3go/wl3G0="
+        "checksum": "Q1jTHKpuVTDXHb/9WDlufi7S3GMiQ="
       },
       {
         "name": "wolfi-keys",
@@ -671,22 +671,22 @@
       },
       {
         "name": "rclone",
-        "url": "https://rbrownwsws.github.io/wolfi-rclone/aarch64/rclone-1.75.0-r23.apk",
-        "version": "1.75.0-r23",
+        "url": "https://rbrownwsws.github.io/wolfi-rclone/aarch64/rclone-1.75.0-r24.apk",
+        "version": "1.75.0-r24",
         "architecture": "aarch64",
         "signature": {
-          "range": "bytes=0-719",
-          "checksum": "sha1-wxVnb+A95GqsJVqDi9ycMCEDxdM="
+          "range": "bytes=0-720",
+          "checksum": "sha1-lyKr/2z5zeiNnVw9wux/28FG/Lc="
         },
         "control": {
-          "range": "bytes=720-5884",
-          "checksum": "sha1-v+rn0WBx3J8/UrBsdwR8sXOL0DE="
+          "range": "bytes=721-5920",
+          "checksum": "sha1-zlbMGb/SVU1ek3bo3AfW0W/Q9bM="
         },
         "data": {
-          "range": "bytes=5885-41450163",
-          "checksum": "sha256-/2tKAWmHmCv3ApfM+74+7ICr3fZYYuBqBssp3pOo/Xo="
+          "range": "bytes=5921-41450017",
+          "checksum": "sha256-JRVmYOgd7ltr94TpdBE3q6qn16nnrYMauNIRuK39HgE="
         },
-        "checksum": "Q1v+rn0WBx3J8/UrBsdwR8sXOL0DE="
+        "checksum": "Q1zlbMGb/SVU1ek3bo3AfW0W/Q9bM="
       },
       {
         "name": "wolfi-keys",
